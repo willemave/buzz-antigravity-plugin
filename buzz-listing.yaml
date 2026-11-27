@@ -11,3 +11,5 @@ setup:
     detail: Run `curl -fsSL https://antigravity.google/cli/install.sh | bash`, then `agy acp --login`.
   - title: Create an agent
     detail: In Agents, create a new agent and choose the Antigravity type. Pick its workspace and model.
+links:
+  docs: https://github.com/willemave/buzz-antigravity-plugin#readme
