@@ -1,0 +1,17 @@
+{
+  "id": "buzz-antigravity",
+  "name": "Antigravity",
+  "apiVersion": 1,
+  "description": "Run local Antigravity CLI agents (Gemini and the other models agy offers) in Buzz over the Agent Client Protocol.",
+  "discovery": {
+    "category": "agents",
+    "tags": ["code", "coding-agents", "gemini", "acp"]
+  },
+  "host": {
+    "processes": [
+      { "id": "agy", "program": "agy", "args": ["acp", "--process-per-session"] }
+    ],
+    "mcp": true,
+    "files": true
+  }
+}

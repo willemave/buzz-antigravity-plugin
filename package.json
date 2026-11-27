@@ -1,0 +1,11 @@
+{
+  "name": "buzz-antigravity",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Antigravity CLI (agy) agents for Buzz over the Agent Client Protocol.",
+  "scripts": {
+    "check": "node --check plugin.js",
+    "test": "node --test test/*.test.mjs"
+  }
+}

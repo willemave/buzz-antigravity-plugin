@@ -1,0 +1,13 @@
+tagline: Run local Antigravity CLI agents in Buzz
+description: |
+  Adds an Antigravity agent type. Each agent runs the Antigravity CLI (`agy acp`)
+  on this computer over the Agent Client Protocol, with Gemini and the other
+  models agy offers. Each conversation is one continuing agy session, and the
+  agent answers with its Buzz tools.
+category: agents
+tags: [code, coding-agents, gemini, acp]
+setup:
+  - title: Install and sign in to the Antigravity CLI
+    detail: Run `curl -fsSL https://antigravity.google/cli/install.sh | bash`, then `agy acp --login`.
+  - title: Create an agent
+    detail: In Agents, create a new agent and choose the Antigravity type. Pick its workspace and model.
